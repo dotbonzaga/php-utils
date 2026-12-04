@@ -1,0 +1,18 @@
+{
+    "name": "dotbonzaga/php-utils",
+    "description": "Utilidades para proyectos en php",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Dotbonzaga\\PhpUtils\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dotbonzaga",
+            "email": "bonzagamichael@gmail.com"
+        }
+    ],
+    "require": {}
+}

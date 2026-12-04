@@ -12,17 +12,14 @@ class fakeStdClass {
     ) {
     }
 
-
     public function setDefaultReturnedData(stdClass $defaultReturnedData): fakeStdClass {
         $this->defaultReturnedData = $defaultReturnedData;
         return $this;
     }
 
-
     public function getInstance(): stdClass {
         return $this->data;
     }
-
 
     public function __set(string $name, mixed $value)
     {

@@ -10,7 +10,8 @@ class Strings
             $string = strtolower($string);
             $needle = strtolower($needle);
         }
-        return strpos($string, $needle) !== false;
+
+        return false !== strpos($string, $needle);
     }
 
     public static function endsWith(string $string, string $needle, $caseSensitive = true): bool
@@ -19,10 +20,11 @@ class Strings
             $string = strtolower($string);
             $needle = strtolower($needle);
         }
+
         return substr($string, -strlen($needle)) === $needle;
     }
 
-    public static function getFromString(string $string, string $start, string $end, $caseSensitive = true): string|bool
+    public static function getFromString(string $string, string $start, string $end, $caseSensitive = true): bool|string
     {
         if (!$caseSensitive) {
             $string = strtolower($string);
@@ -31,9 +33,10 @@ class Strings
         }
         $startPos = strpos($string, $start);
         $endPos = strpos($string, $end);
-        if ($startPos === false || $endPos === false) {
+        if (false === $startPos || false === $endPos) {
             return false;
         }
+
         return substr($string, $startPos + strlen($start), $endPos - $startPos - strlen($start));
     }
 
@@ -43,6 +46,7 @@ class Strings
             $string = strtolower($string);
             $needle = strtolower($needle);
         }
+
         return substr($string, 0, strlen($needle)) === $needle;
     }
 
@@ -60,5 +64,4 @@ class Strings
     {
         return filter_var($email, FILTER_VALIDATE_EMAIL);
     }
-
 }

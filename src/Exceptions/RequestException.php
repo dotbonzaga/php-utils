@@ -6,5 +6,4 @@ use RuntimeException;
 
 class RequestException extends RuntimeException implements ExceptionInterface
 {
-
 }

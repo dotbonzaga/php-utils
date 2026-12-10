@@ -6,5 +6,4 @@ use RuntimeException;
 
 final class DatabaseException extends RuntimeException implements ExceptionInterface
 {
-
 }

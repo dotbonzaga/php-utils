@@ -6,5 +6,4 @@ use UnexpectedValueException;
 
 class KeyArrayException extends UnexpectedValueException implements ExceptionInterface
 {
-
 }

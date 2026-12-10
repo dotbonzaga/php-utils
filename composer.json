@@ -1,6 +1,6 @@
 {
     "name": "dotbonzaga/php-utils",
-    "description": "Utilidades para proyectos en php",
+    "description": "A lightweight set of PHP utilities focused on handling repetitive, day-to-day tasks.",
     "type": "library",
     "license": "MIT",
     "autoload": {

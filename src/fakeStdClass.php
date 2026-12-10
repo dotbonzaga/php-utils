@@ -4,7 +4,8 @@ namespace Dotbonzaga\PhpUtils;
 
 use stdClass;
 
-class fakeStdClass {
+class fakeStdClass
+{
 
     public function __construct(
         protected stdClass $data = new stdClass(),
@@ -12,12 +13,14 @@ class fakeStdClass {
     ) {
     }
 
-    public function setDefaultReturnedData(stdClass $defaultReturnedData): fakeStdClass {
+    public function setDefaultReturnedData(stdClass $defaultReturnedData): fakeStdClass
+    {
         $this->defaultReturnedData = $defaultReturnedData;
         return $this;
     }
 
-    public function getInstance(): stdClass {
+    public function getInstance(): stdClass
+    {
         return $this->data;
     }
 
